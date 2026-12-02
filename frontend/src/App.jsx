@@ -17,6 +17,7 @@ import { PAGES, AREAS, REDIRECTS } from './data/site'
 // heaviest part of the site and most visitors land on a marketing page first,
 // so it loads on demand.
 const BookNow = lazy(() => import('./pages/BookNow'))
+const HobbitonDayTours = lazy(() => import('./pages/HobbitonDayTours'))
 const PaymentSuccess = lazy(() => import('./pages/PaymentSuccess'))
 
 const withSuspense = (el) => (
@@ -55,6 +56,7 @@ export default function App() {
 
           {/* Booking flow — mirrored verbatim from bookaride.co.nz */}
           <Route path="book-now" element={withSuspense(<BookNow />)} />
+          <Route path="hobbiton-tours" element={withSuspense(<HobbitonDayTours />)} />
           <Route path="payment/success" element={withSuspense(<PaymentSuccess />)} />
           <Route path="payment-success" element={withSuspense(<PaymentSuccess />)} />
 
