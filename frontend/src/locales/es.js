@@ -41,7 +41,7 @@ export default {
       { q: "¿Cuánto cuesta un servicio de shuttle?", a: "Depende de la distancia y del número de pasajeros. Introduzca su viaje en la página de reservas para ver el precio fijo exacto antes de pagar." },
       { q: "¿Comparto el shuttle con otras personas?", a: "No. Cada reserva es privada para su grupo." },
       { q: "¿Cuántos pasajeros pueden llevar?", a: "Hasta 11 pasajeros por vehículo con equipaje. Para grupos más grandes enviamos más de un vehículo. Llame al 022 355 2808 y lo organizamos." },
-      { q: "¿Puedo cancelar?", a: "Sí. Si cancela con más de 24 horas de antelación a la recogida, el reembolso es completo." },
+      { q: "¿Puedo cancelar?", a: "Sí. Si cancela con más de 24 horas de antelación a la recogida, se reembolsa el importe, salvo la comisión de pago con tarjeta." },
     ],
     fleetAlt: "Furgoneta de pasajeros Toyota Hiace de techo alto utilizada por {{brand}}",
     fleetBadgeTitle: "Hasta 11 pasajeros",
@@ -61,7 +61,7 @@ export default {
         { title: "Traslados a la terminal de cruceros", text: "Entre Queens Wharf o Princes Wharf y su hotel, su casa o el aeropuerto, con espacio para el equipaje del crucero." },
         { title: "Excursiones de un día a Hobbiton", text: "Un traslado privado de ida y vuelta al Hobbiton Movie Set, cerca de Matamata, a unas dos horas por trayecto. Las entradas de la visita se reservan aparte con Hobbiton." },
         { title: "Viajes de trabajo", text: "Traslade a empleados o visitantes entre oficinas, hoteles y recintos, con un recibo por correo electrónico para cada reserva." },
-        { title: "Trasnoches", text: "Un regreso seguro a casa a cualquier hora. Las recogidas entre las 23:00 y las 5:59 llevan un recargo nocturno de 15 NZD, que se muestra antes de pagar." },
+        { title: "Trasnoches", text: "Un regreso seguro a casa a cualquier hora. Las recogidas entre las 23:00 y las 5:59 llevan un recargo nocturno de 10 a 20 NZD según el tamaño del vehículo, que se muestra antes de pagar." },
       ],
       faqsTitle: "Preguntas frecuentes sobre el shuttle privado",
       faqs: [
@@ -113,7 +113,7 @@ export default {
       included: [
         { title: "Seguimiento de vuelos", text: "Añada su número de vuelo al reservar. Si el vuelo se adelanta o se retrasa, la hora de recogida cambia con él." },
         { title: "Sillas infantiles gratis", text: "Sillas para bebé, sillas infantiles y elevadores sin coste si se solicitan al reservar." },
-        { title: "Precio fijo", text: "Se muestra antes de pagar e incluye el GST. Las recogidas entre las 23:00 y las 5:59 añaden un recargo nocturno de 15 NZD." },
+        { title: "Precio fijo", text: "Se muestra antes de pagar e incluye el GST. Las recogidas entre las 23:00 y las 5:59 añaden un recargo nocturno de 10 a 20 NZD según el tamaño del vehículo." },
       ],
       faqsTitle: "Preguntas frecuentes sobre el shuttle al aeropuerto",
       faqs: [

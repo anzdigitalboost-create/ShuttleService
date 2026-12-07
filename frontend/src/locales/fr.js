@@ -41,7 +41,7 @@ export default {
       { q: "Combien coûte un service de navette ?", a: "Cela dépend de la distance et du nombre de passagers. Saisissez votre trajet sur la page de réservation pour voir le prix fixe exact avant de payer." },
       { q: "Est-ce que je partage la navette avec d'autres personnes ?", a: "Non. Chaque réservation est réservée à votre groupe." },
       { q: "Combien de passagers pouvez-vous transporter ?", a: "Jusqu'à 11 passagers par véhicule avec bagages. Pour les groupes plus importants, nous envoyons plusieurs véhicules. Appelez le 022 355 2808 et nous nous en occupons." },
-      { q: "Puis-je annuler ?", a: "Oui. En annulant plus de 24 heures avant la prise en charge, vous êtes intégralement remboursé." },
+      { q: "Puis-je annuler ?", a: "Oui. En annulant plus de 24 heures avant la prise en charge, vous êtes remboursé, hors frais de paiement par carte." },
     ],
     fleetAlt: "Minibus Toyota Hiace à toit surélevé utilisé par {{brand}}",
     fleetBadgeTitle: "Jusqu'à 11 passagers",
@@ -61,7 +61,7 @@ export default {
         { title: "Transferts vers le terminal de croisière", text: "Entre Queens Wharf ou Princes Wharf et votre hôtel, votre domicile ou l'aéroport, avec de la place pour les bagages de croisière." },
         { title: "Excursions d'une journée à Hobbiton", text: "Un transfert privé aller-retour vers le Hobbiton Movie Set, près de Matamata, à environ deux heures de route par trajet. Les billets de visite se réservent séparément auprès de Hobbiton." },
         { title: "Déplacements professionnels", text: "Transportez collaborateurs ou visiteurs entre bureaux, hôtels et lieux d'événement, avec un reçu envoyé par e-mail pour chaque réservation." },
-        { title: "Sorties tardives", text: "Un retour en toute sécurité à toute heure. Les prises en charge entre 23 h et 5 h 59 font l'objet d'un supplément de nuit de 15 NZD, affiché avant le paiement." },
+        { title: "Sorties tardives", text: "Un retour en toute sécurité à toute heure. Les prises en charge entre 23 h et 5 h 59 font l'objet d'un supplément de nuit de 10 à 20 NZD selon la taille du véhicule, affiché avant le paiement." },
       ],
       faqsTitle: "Questions fréquentes sur la navette privée",
       faqs: [
@@ -113,7 +113,7 @@ export default {
       included: [
         { title: "Suivi des vols", text: "Ajoutez votre numéro de vol lors de la réservation. Si le vol est en avance ou en retard, l'heure de prise en charge change avec lui." },
         { title: "Sièges enfants gratuits", text: "Sièges bébé, sièges enfants et rehausseurs sans frais, sur demande lors de la réservation." },
-        { title: "Prix fixe", text: "Affiché avant le paiement, GST comprise. Les prises en charge entre 23 h et 5 h 59 ajoutent un supplément de nuit de 15 NZD." },
+        { title: "Prix fixe", text: "Affiché avant le paiement, GST comprise. Les prises en charge entre 23 h et 5 h 59 ajoutent un supplément de nuit de 10 à 20 NZD selon la taille du véhicule." },
       ],
       faqsTitle: "Questions fréquentes sur la navette aéroport",
       faqs: [
