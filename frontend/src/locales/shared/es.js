@@ -39,7 +39,7 @@ export default {
   },
   "sticky": "Precio al instante — reserve en 60 s",
   "reassure": [
-    "Cancelación gratuita (más de 24 h antes de la recogida)",
+    "Reembolso si cancela más de 24 h antes de la recogida",
     "Confirmación inmediata por correo electrónico",
     "Pago seguro con Stripe",
     "Conductores profesionales con seguro completo"

@@ -30,7 +30,7 @@ export default function Terms() {
 
           <Section title="3. Cancellation & Refund Policy">
             <ul>
-              <li><strong>More than 24 hours before pickup:</strong> Full refund, no cancellation fee.</li>
+              <li><strong>More than 24 hours before pickup:</strong> Refund of the fare, with no cancellation fee. The card processing fee is not refundable.</li>
               <li><strong>Less than 24 hours before pickup:</strong> No refund. You may reschedule at our discretion.</li>
               <li><strong>No-shows:</strong> No refund will be issued if the passenger is not at the agreed pickup location.</li>
               <li>To cancel, email info@bookaride.co.nz or call 022 355 2808 with your booking reference number.</li>

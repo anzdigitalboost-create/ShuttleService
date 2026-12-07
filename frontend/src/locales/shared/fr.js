@@ -39,7 +39,7 @@ export default {
   },
   "sticky": "Prix immédiat — réservez en 60 s",
   "reassure": [
-    "Annulation gratuite (plus de 24 h avant la prise en charge)",
+    "Remboursement si vous annulez plus de 24 h avant la prise en charge",
     "Confirmation immédiate par e-mail",
     "Paiement sécurisé par Stripe",
     "Chauffeurs professionnels, entièrement assurés"

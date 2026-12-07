@@ -39,7 +39,7 @@ export default {
   },
   "sticky": "Get Instant Price — Book in 60s",
   "reassure": [
-    "Free cancellation (24h+ before pickup)",
+    "Refund if you cancel 24h+ before pickup",
     "Instant confirmation by email",
     "Secure Stripe checkout",
     "Fully insured, professional drivers"
