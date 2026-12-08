@@ -103,8 +103,32 @@ Six languages: en, zh, ja, ko, es, fr. All customer-facing text lives in
 - Not translated, by design: the booking and payment-success pages (mirrored
   from the platform) and the Terms and Privacy pages (English, with a
   translated notice).
-- The prerendered HTML snapshots and sitemap are English; `?lang=xx`
-  variants render in the browser.
+- **Each language has its own URL path.** English is the bare path
+  (`/about`); the others are prefixed (`/ja/about`, `/zh/…`). Helpers are in
+  `src/lib/lang.js`. `main.jsx` sets the router `basename` from the prefix, so
+  components keep writing plain `<Link to="/about">` and stay in the visitor's
+  language. Never hard-code a language prefix in a link. The language switcher
+  navigates to the other language's URL; on English-only pages it changes
+  language in place so a half-filled booking form is not lost. Old `?lang=xx`
+  links are redirected to the prefixed URL in `main.jsx`.
+- An unprefixed URL still follows a remembered choice or the browser language
+  for the visitor, but its canonical stays English: the URL decides.
+- `npm run build` runs three steps: the client build, a server build of
+  `src/entry-server.jsx` into `.ssr/` (git-ignored), then
+  `scripts/prerender.mjs`, which renders every route in every language to
+  `dist/<route>/index.html` and `dist/<lang>/<route>/index.html` **with the
+  page body**, and writes `dist/sitemap.xml` (one entry per language URL).
+  The build fails if a page renders no `<h1>`.
+- Because pages are rendered at build time, code that runs during render must
+  not touch `window`, `document` or `localStorage`; keep those in effects or
+  event handlers.
+- Routes marked `translated: false` in `data/routes.js` (booking, Hobbiton
+  tours, Terms, Privacy) are English only; pass `translated={false}` to
+  `<PageMeta>` on such pages.
+- `vercel.json` sends URLs without a snapshot to `dist/app-shell.html`, an
+  empty shell with no canonical. The Stripe return pages (`/payment-success`,
+  `/payment/success`) get their own copy of that shell as static files, so
+  they never depend on the rewrite.
 
 ## Deploy
 

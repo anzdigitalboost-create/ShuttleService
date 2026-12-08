@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import siteConfig from '../config/siteConfig'
+import { pathLang, localizedPath } from '../lib/lang'
 
 const SITE_URL = siteConfig.siteUrl
 const SITE_NAME = siteConfig.siteName
@@ -34,24 +35,27 @@ function setLink(rel, href, hreflang) {
  * Per-page SEO: title, description, canonical, Open Graph and hreflang
  * alternates for every supported language.
  *
- * A translated page reached as `?lang=xx` is its own URL, so its canonical
- * points at itself. If it pointed at the English URL, search engines would
- * treat the translation as a duplicate and ignore the hreflang alternates.
+ * Each language has its own URL (/about, /ja/about), and a translated page is
+ * canonical to itself. A visitor whose browser language switched an English
+ * URL to another language still gets the English canonical: the URL decides,
+ * not what is on screen.
  *
+ * Pass `translated={false}` for pages that exist in English only (Terms,
+ * Privacy): they are canonical to the English URL and list no alternates.
  * Pass `noindex` for pages that must stay out of search results (404).
  */
-export default function PageMeta({ title, description, noindex = false }) {
-  const { pathname, search } = useLocation()
+export default function PageMeta({ title, description, noindex = false, translated = true }) {
+  const { pathname } = useLocation() // route path, without the language prefix
   const { t } = useTranslation()
   const siteTitle = t('meta.siteTitle')
 
   useEffect(() => {
     const fullTitle = title ? `${title} | ${SITE_NAME}` : siteTitle
-    const url = `${SITE_URL}${pathname === '/' ? '' : pathname}`
-    const langUrl = (lng) => (lng === 'en' ? url : `${url}?lang=${lng}`)
-
-    const requested = new URLSearchParams(search).get('lang')
-    const urlLang = LANGS.includes(requested) ? requested : 'en'
+    const langUrl = (lng) => {
+      const p = localizedPath(lng, pathname)
+      return `${SITE_URL}${p === '/' ? '' : p}`
+    }
+    const urlLang = translated ? pathLang(window.location.pathname) : 'en'
 
     document.title = fullTitle
     if (description) {
@@ -66,15 +70,18 @@ export default function PageMeta({ title, description, noindex = false }) {
     setLink('canonical', langUrl(urlLang))
 
     // hreflang alternates for international SEO
-    setLink('alternate', url, 'x-default')
-    LANGS.forEach((lng) => setLink('alternate', langUrl(lng), lng))
+    document.head.querySelectorAll('link[rel="alternate"][hreflang]').forEach((el) => el.remove())
+    if (translated) {
+      setLink('alternate', langUrl('en'), 'x-default')
+      LANGS.forEach((lng) => setLink('alternate', langUrl(lng), lng))
+    }
 
     if (noindex) {
       setMeta('name', 'robots', 'noindex')
       // Remove on leaving, so the next page is not left marked noindex.
       return () => document.head.querySelector('meta[name="robots"][content="noindex"]')?.remove()
     }
-  }, [title, description, pathname, search, siteTitle, noindex])
+  }, [title, description, pathname, siteTitle, noindex, translated])
 
   return null
 }
