@@ -2,7 +2,7 @@ import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import { useLocation } from 'react-router-dom';
 import siteConfig from '../config/siteConfig';
-import { SUPPORTED_LANGUAGES, getPathWithoutLang, getLocalizedPath } from '../config/languages';
+import { SUPPORTED_LANGUAGES, getPathWithoutLang } from '../config/languages';
 
 export const SEO = ({ 
   title, 
@@ -29,16 +29,6 @@ export const SEO = ({
   const canonicalUrl = `${siteUrl}${cleanPath === '/' ? '' : cleanPath}`;
   const imageUrl = ogImage || defaultImage;
 
-  // Generate hreflang URLs for all supported languages
-  const generateHreflangUrls = () => {
-    return SUPPORTED_LANGUAGES.map(lang => ({
-      lang: lang.hreflang,
-      url: `${siteUrl}${getLocalizedPath(cleanPath, lang.code)}`
-    }));
-  };
-
-  const hreflangUrls = generateHreflangUrls();
-
   // Get language name for meta tag
   const currentLanguage = SUPPORTED_LANGUAGES.find(l => l.code === currentLang);
   const languageName = currentLanguage ? currentLanguage.name : 'English';
@@ -55,12 +45,9 @@ export const SEO = ({
       {/* Canonical URL */}
       <link rel="canonical" href={canonicalUrl} />
 
-      {/* Hreflang Tags for International SEO */}
-      {hreflangUrls.map(({ lang, url }) => (
-        <link key={lang} rel="alternate" hrefLang={lang} href={url} />
-      ))}
-      {/* x-default for language selector page */}
-      <link rel="alternate" hrefLang="x-default" href={canonicalUrl} />
+      {/* No hreflang alternates: the pages that use this component (booking,
+          Hobbiton day tours) exist in English only. A /ja/… or /zh/… copy of
+          them is the same English page and is canonical to the URL above. */}
 
       {/* Open Graph / Facebook */}
       <meta property="og:type" content={ogType} />

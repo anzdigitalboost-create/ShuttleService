@@ -30,3 +30,6 @@ logs/
 
 # Migration exports
 backend/mongo_export/
+
+# Build-time renderer output (see frontend/scripts/prerender.mjs)
+frontend/.ssr/

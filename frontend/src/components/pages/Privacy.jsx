@@ -8,7 +8,7 @@ export default function Privacy() {
   return (
     <div className="py-20 min-h-[calc(100vh-88px)]">
       <div className="container-max px-4 sm:px-6 max-w-3xl">
-        <PageMeta title={t('meta.privacy.title')} description={t('meta.privacy.desc')} />
+        <PageMeta title={t('meta.privacy.title')} description={t('meta.privacy.desc')} translated={false} />
         {notice && <p className="mb-6 rounded-xl bg-brand-50 border border-brand-100 px-4 py-3 text-sm text-slate-700">{notice}</p>}
         <h1 className="text-4xl font-bold text-slate-900 mb-2">Privacy Policy</h1>
         <p className="text-slate-500 text-sm mb-10">Last updated: November 2026</p>
