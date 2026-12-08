@@ -41,7 +41,7 @@ are this site's own.
 - `src/data/site.js` — `PAGES` (each marketing page as a list of blocks),
   `NAV`, `AREAS`, `REDIRECTS`. Routes, the menu, the footer, the prerender
   snapshots and the sitemap all follow from this file.
-  Pages here: `/private-shuttle`, `/group-shuttle`, `/airport-shuttle`; no area pages (`AREAS = {}`).
+  Pages here: `/private-shuttle`, `/group-shuttle`, `/airport-shuttle`, and `/pricing` (footer link only, `footer: true`; copy in `locales/pricing/<lang>.js`; states no fares; re-check the platform's `api/_lib/pricing.js` before changing it); no area pages (`AREAS = {}`).
 - `src/components/pages/ContentPage.jsx` renders any page in `PAGES`;
   `AreaLanding.jsx` renders an area page; `Home.jsx` is this site's own.
 - `src/components/Sections.jsx` and `layout/*` use only semantic classes
