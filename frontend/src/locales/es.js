@@ -1,9 +1,10 @@
+import pricing from './pricing/es.js'
 // Español — must mirror en.js exactly (keys, list lengths, {{placeholders}}).
 import shared from './shared/es.js'
 
 export default {
   ...shared,
-  nav: { ...shared.nav, private: "Shuttle privado", groups: "Shuttle para grupos", airport: "Shuttle al aeropuerto" },
+  nav: { ...shared.nav, pricing: pricing.nav, private: "Shuttle privado", groups: "Shuttle para grupos", airport: "Shuttle al aeropuerto" },
   hero: {
     badge: "Alquiler de shuttle privado en Auckland",
     title1: "De su puerta a la ",
@@ -48,6 +49,7 @@ export default {
     fleetBadgeText: "por vehículo, con equipaje",
   },
   pages: {
+    pricing: pricing.page,
     private: {
       eyebrow: "De punto a punto por todo Auckland",
       title: "Alquiler de",
@@ -126,6 +128,7 @@ export default {
   },
   meta: {
     ...shared.meta,
+    pricing: pricing.meta,
     siteTitle: "Shuttle Service — Shuttles privados y para grupos en Auckland",
     home: { desc: "Shuttle Service ofrece alquiler de shuttles privados y para grupos en todo Auckland, incluidos traslados al aeropuerto, a cruceros y a eventos. Precios fijos, 24/7. Reserve en línea en 60 segundos." },
     private: { title: "Alquiler de shuttle privado en Auckland — De punto a punto", desc: "Alquile un shuttle privado con conductor en cualquier lugar de Auckland: bodegas, conciertos, terminales de cruceros, excursiones a Hobbiton y viajes de trabajo. Un vehículo, un precio fijo." },

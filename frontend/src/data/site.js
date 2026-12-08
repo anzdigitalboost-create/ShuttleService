@@ -35,6 +35,18 @@ export const PAGES = [
       { type: 'faq', key: 'faqs' },
     ],
   },
+  // Reached from the footer, not the main menu (`footer: true`).
+  {
+    id: 'pricing',
+    path: '/pricing',
+    icon: 'BadgeDollarSign',
+    footer: true,
+    blocks: [
+      { type: 'features', key: 'factors', icons: ['Route', 'Users', 'Car', 'Moon', 'Baby', 'Receipt'] },
+      { type: 'steps', key: 'steps' },
+      { type: 'faq', key: 'faqs' },
+    ],
+  },
 ]
 
 export const NAV = [

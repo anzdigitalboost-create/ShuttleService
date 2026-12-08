@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { Phone, Mail, MapPin, Clock } from 'lucide-react'
 import Logo from '../Logo'
-import { NAV, AREAS } from '../../data/site'
+import { NAV, PAGES, AREAS } from '../../data/site'
 import { PHONE_DISPLAY, PHONE_TEL, EMAIL } from '../../config/siteConfig'
 
 export default function Footer() {
@@ -14,6 +14,7 @@ export default function Footer() {
       title: t('footer.colShuttles'),
       links: [
         ...NAV.filter(({ key }) => !['home', 'about', 'contact'].includes(key)).map(({ key, path }) => ({ label: t(`nav.${key}`), path })),
+        ...PAGES.filter((p) => p.footer).map(({ id, path }) => ({ label: t(`nav.${id}`), path })),
         { label: t('footer.bookOnline'), path: '/book-now' },
       ],
     },

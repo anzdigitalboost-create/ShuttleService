@@ -1,3 +1,4 @@
+import pricing from './pricing/en.js'
 // English — the source locale for shuttleservice.co.nz. Every other file in
 // this folder must keep the same shape (same keys, same list lengths, same
 // {{placeholders}}); `npm run check:locales` enforces it before each build.
@@ -6,7 +7,7 @@ import shared from './shared/en.js'
 
 export default {
   ...shared,
-  nav: { ...shared.nav, private: 'Private Shuttle', groups: 'Group Shuttle', airport: 'Airport Shuttle' },
+  nav: { ...shared.nav, pricing: pricing.nav, private: 'Private Shuttle', groups: 'Group Shuttle', airport: 'Airport Shuttle' },
   hero: {
     badge: 'Private shuttle hire in Auckland',
     title1: "From your door to the ",
@@ -51,6 +52,7 @@ export default {
     fleetBadgeText: 'per vehicle, with luggage',
   },
   pages: {
+    pricing: pricing.page,
     private: {
       eyebrow: 'Point to point across Auckland',
       title: 'Private Shuttle',
@@ -129,6 +131,7 @@ export default {
   },
   meta: {
     ...shared.meta,
+    pricing: pricing.meta,
     siteTitle: 'Shuttle Service — Private & Group Shuttles in Auckland',
     home: { desc: 'Shuttle Service offers private and group shuttle hire across Auckland, including airport, cruise and event transfers. Fixed prices, 24/7. Book online in 60 seconds.' },
     private: { title: 'Private Shuttle Hire Auckland — Point to Point', desc: 'Hire a private shuttle and driver anywhere in Auckland: wineries, concerts, cruise terminals, Hobbiton day trips and work travel. One vehicle, one fixed price.' },
