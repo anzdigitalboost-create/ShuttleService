@@ -43,6 +43,7 @@ export default {
       { q: "Est-ce que je partage la navette avec d'autres personnes ?", a: "Non. Chaque réservation est réservée à votre groupe." },
       { q: "Combien de passagers pouvez-vous transporter ?", a: "Jusqu'à 11 passagers par véhicule avec bagages. Pour les groupes plus importants, nous envoyons plusieurs véhicules. Appelez le 022 355 2808 et nous nous en occupons." },
       { q: "Puis-je annuler ?", a: "Oui. En annulant plus de 24 heures avant la prise en charge, vous êtes remboursé, hors frais de paiement par carte." },
+      { q: "Quel délai faut-il prévoir pour réserver ?", a: "Réservez en ligne au moins 24 heures avant l’heure de prise en charge. Pour une navette dans un délai plus court, appelez le 022 355 2808 et nous vérifierons les disponibilités." },
     ],
     fleetAlt: "Minibus Toyota Hiace à toit surélevé utilisé par {{brand}}",
     fleetBadgeTitle: "Jusqu'à 11 passagers",

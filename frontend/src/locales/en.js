@@ -46,6 +46,7 @@ export default {
       { q: 'Do I share the shuttle with anyone?', a: 'No. Every booking is private to your group.' },
       { q: 'How many passengers can you take?', a: 'Up to 11 passengers per vehicle with luggage. For larger groups we send more than one vehicle. Call 022 355 2808 and we will arrange it.' },
       { q: 'Can I cancel?', a: 'Yes. Cancel more than 24 hours before pickup for a refund, less the card processing fee.' },
+      { q: "How much notice do you need for a booking?", a: "Book online at least 24 hours before your pickup time. For a shuttle at shorter notice, phone 022 355 2808 and we will check availability." },
     ],
     fleetAlt: 'Toyota Hiace high-roof passenger van used by {{brand}}',
     fleetBadgeTitle: 'Up to 11 passengers',

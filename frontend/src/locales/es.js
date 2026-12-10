@@ -43,6 +43,7 @@ export default {
       { q: "¿Comparto el shuttle con otras personas?", a: "No. Cada reserva es privada para su grupo." },
       { q: "¿Cuántos pasajeros pueden llevar?", a: "Hasta 11 pasajeros por vehículo con equipaje. Para grupos más grandes enviamos más de un vehículo. Llame al 022 355 2808 y lo organizamos." },
       { q: "¿Puedo cancelar?", a: "Sí. Si cancela con más de 24 horas de antelación a la recogida, se reembolsa el importe, salvo la comisión de pago con tarjeta." },
+      { q: "¿Con cuánto aviso hay que reservar?", a: "Reserve online al menos 24 horas antes de la hora de recogida. Para un shuttle con menos margen, llame al 022 355 2808 y comprobaremos la disponibilidad." },
     ],
     fleetAlt: "Furgoneta de pasajeros Toyota Hiace de techo alto utilizada por {{brand}}",
     fleetBadgeTitle: "Hasta 11 pasajeros",
