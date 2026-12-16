@@ -24,7 +24,7 @@ export const ROUTES = [
   // The booking page is mirrored from the platform and is English only.
   page('/book-now', { title: 'Book a Shuttle Online', desc: 'Book your shuttle in 60 seconds. Live fixed pricing, secure card payment and instant email confirmation.' }, 0.9, 'monthly', { translated: false, body: false }),
   // Fixed-price day tours, mirrored from the platform (English only).
-  page('/hobbiton-tours', { title: 'Private Hobbiton Day Tours from Auckland', desc: 'Private Hobbiton day tours from anywhere in Auckland from $650 per vehicle, GST included. Add the Waitomo Glowworm Caves. Book and pay online.' }, 0.8, 'monthly', { translated: false, body: false }),
+  page('/hobbiton-tours', { title: 'Private Hobbiton Day Tours from Auckland', desc: 'Private Hobbiton day tours from anywhere in Auckland from $700 per vehicle, GST included. Add the Waitomo Glowworm Caves. Book and pay online.' }, 0.8, 'monthly', { translated: false, body: false }),
   // Area pages are templated: the prerender step fills area.metaTitle and
   // area.metaDesc with each language's own name, drive time and suburbs.
   ...Object.entries(AREAS).map(([slug, a]) => {
