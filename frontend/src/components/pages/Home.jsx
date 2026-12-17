@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { motion } from 'framer-motion'
-import { Navigation, Users, Plane, Clock, CreditCard, Baby } from 'lucide-react'
+import { Navigation, Users, Plane, Clock, CreditCard, Baby, Wine, Bus, ArrowRight } from 'lucide-react'
 import GoogleReviews from '../GoogleReviews'
 import PageMeta from '../PageMeta'
 import { fadeUp, SectionHeading, FeatureGrid, Faq, CtaBand, HeroActions, withIcons } from '../Sections'
@@ -10,6 +10,10 @@ import { fadeUp, SectionHeading, FeatureGrid, Faq, CtaBand, HeroActions, withIco
 const WAY_ICONS = [Navigation, Users, Plane]
 const WAY_PATHS = ['/private-shuttle', '/group-shuttle', '/airport-shuttle']
 const WHY_ICONS = [Users, CreditCard, Clock, Baby]
+// The hire section sits above the general reasons: this site is about hire
+// first, and the airport is one of three uses.
+const HIRE_ICONS = [Wine, Users, Bus]
+const HIRE_PATHS = ['/private-shuttle', '/group-shuttle']
 
 export default function Home() {
   const { t } = useTranslation()
@@ -83,8 +87,23 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── WHY ─────────────────────────────────────────────── */}
+      {/* ── HIRE ────────────────────────────────────────────── */}
       <section className="section-padding band-alt">
+        <div className="container-max">
+          <SectionHeading eyebrow={t('home.hireEyebrow')} title={t('home.hireTitle')}>{t('home.hireText')}</SectionHeading>
+          <FeatureGrid items={withIcons(t('home.hire'), HIRE_ICONS)} cols={3} />
+          <p className="flex flex-wrap justify-center gap-x-8 gap-y-3 mt-10">
+            {t('home.hireLinks').map((label, i) => (
+              <Link key={HIRE_PATHS[i]} to={HIRE_PATHS[i]} className="inline-flex items-center gap-1.5 font-semibold text-brand hover:underline">
+                {label} <ArrowRight className="w-4 h-4" />
+              </Link>
+            ))}
+          </p>
+        </div>
+      </section>
+
+      {/* ── WHY ─────────────────────────────────────────────── */}
+      <section className="section-padding">
         <div className="container-max">
           <SectionHeading eyebrow={t('home.whyEyebrow')} title={t('home.whyTitle')} />
           <FeatureGrid items={withIcons(t('home.why'), WHY_ICONS)} cols={4} />

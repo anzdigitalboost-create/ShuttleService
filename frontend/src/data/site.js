@@ -12,6 +12,8 @@ export const PAGES = [
     icon: 'Navigation',
     blocks: [
       { type: 'features', key: 'uses', icons: ['Wine', 'Music', 'Ship', 'Mountain', 'Briefcase', 'Moon'] },
+      { type: 'steps', key: 'how' },
+      { type: 'features', key: 'know', icons: ['Route', 'CalendarClock', 'MapPin'] },
       { type: 'faq', key: 'faqs' },
     ],
   },
@@ -22,6 +24,8 @@ export const PAGES = [
     blocks: [
       { type: 'checks', key: 'types', icons: ['PartyPopper', 'Trophy'] },
       { type: 'features', key: 'included', icons: ['Users', 'CreditCard', 'Luggage'] },
+      { type: 'steps', key: 'plan' },
+      { type: 'features', key: 'occasions', icons: ['Presentation', 'Cake', 'Ship'] },
       { type: 'faq', key: 'faqs' },
     ],
   },
