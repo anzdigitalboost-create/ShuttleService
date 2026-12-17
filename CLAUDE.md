@@ -42,6 +42,11 @@ are this site's own.
   `NAV`, `AREAS`, `REDIRECTS`. Routes, the menu, the footer, the prerender
   snapshots and the sitemap all follow from this file.
   Pages here: `/private-shuttle`, `/group-shuttle`, `/airport-shuttle`, and `/pricing` (footer link only, `footer: true`; copy in `locales/pricing/<lang>.js`; states no fares; re-check the platform's `api/_lib/pricing.js` before changing it); no area pages (`AREAS = {}`).
+- Hire comes first on this site (Search Console, 2026-12-11: nearly all
+  impressions were airport terms, which belong to the airport storefront). The
+  home page has a hire section above "Why book with us"; the private and group
+  pages carry booking steps, planning notes and hire FAQs. Keep new content
+  about hire, not airport runs.
 - `src/components/pages/ContentPage.jsx` renders any page in `PAGES`;
   `AreaLanding.jsx` renders an area page; `Home.jsx` is this site's own.
 - `src/components/Sections.jsx` and `layout/*` use only semantic classes
