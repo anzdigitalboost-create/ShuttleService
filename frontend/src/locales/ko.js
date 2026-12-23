@@ -1,10 +1,11 @@
 import pricing from './pricing/ko.js'
+import occasions from './occasions/ko.js'
 // 한국어 — must mirror en.js exactly (keys, list lengths, {{placeholders}}).
 import shared from './shared/ko.js'
 
 export default {
   ...shared,
-  nav: { ...shared.nav, pricing: pricing.nav, private: '전용 셔틀', groups: '단체 셔틀', airport: '공항 셔틀' },
+  nav: { ...shared.nav, pricing: pricing.nav, wedding: occasions.wedding.nav, corporate: occasions.corporate.nav, private: '전용 셔틀', groups: '단체 셔틀', airport: '공항 셔틀' },
   hero: {
     badge: '오클랜드 전용 셔틀 대절',
     title1: "집 앞에서 ",
@@ -61,6 +62,8 @@ export default {
   },
   pages: {
     pricing: pricing.page,
+    wedding: occasions.wedding.page,
+    corporate: occasions.corporate.page,
     private: {
       eyebrow: '오클랜드 전역 목적지 직행',
       title: '전용 셔틀',
@@ -177,6 +180,8 @@ export default {
   meta: {
     ...shared.meta,
     pricing: pricing.meta,
+    wedding: occasions.wedding.meta,
+    corporate: occasions.corporate.meta,
     siteTitle: 'Shuttle Service — 오클랜드 전용·단체 셔틀',
     home: { desc: 'Shuttle Service는 공항, 크루즈, 행사 이동을 포함해 오클랜드 전역에서 전용 및 단체 셔틀 대절을 제공합니다. 고정 요금, 연중무휴 24시간. 60초 만에 온라인 예약.' },
     private: { title: '오클랜드 전용 셔틀 대절 — 목적지 직행', desc: '오클랜드 어디서나 기사가 포함된 전용 셔틀을 대절하세요. 와이너리, 콘서트, 크루즈 터미널, Hobbiton 당일 여행, 업무 이동. 차량 한 대, 고정 요금 하나.' },

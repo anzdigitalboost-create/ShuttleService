@@ -39,6 +39,32 @@ export const PAGES = [
       { type: 'faq', key: 'faqs' },
     ],
   },
+  // Occasion pages for hire (copy in locales/occasions/<lang>.js). Reached from
+  // the footer and from the home page's hire section.
+  {
+    id: 'wedding',
+    path: '/wedding-shuttle',
+    icon: 'Heart',
+    footer: true,
+    blocks: [
+      { type: 'features', key: 'moves', icons: ['Church', 'GlassWater', 'Moon'] },
+      { type: 'steps', key: 'plan' },
+      { type: 'features', key: 'know', icons: ['Clock', 'Moon', 'MapPin'] },
+      { type: 'faq', key: 'faqs' },
+    ],
+  },
+  {
+    id: 'corporate',
+    path: '/corporate-shuttle',
+    icon: 'Briefcase',
+    footer: true,
+    blocks: [
+      { type: 'features', key: 'uses', icons: ['Presentation', 'Plane', 'Mountain', 'PartyPopper', 'HardHat', 'Ticket'] },
+      { type: 'steps', key: 'plan' },
+      { type: 'features', key: 'know', icons: ['Users', 'PlaneLanding', 'CalendarClock'] },
+      { type: 'faq', key: 'faqs' },
+    ],
+  },
   // Reached from the footer, not the main menu (`footer: true`).
   {
     id: 'pricing',

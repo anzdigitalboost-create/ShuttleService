@@ -1,10 +1,11 @@
 import pricing from './pricing/fr.js'
+import occasions from './occasions/fr.js'
 // Français — must mirror en.js exactly (keys, list lengths, {{placeholders}}).
 import shared from './shared/fr.js'
 
 export default {
   ...shared,
-  nav: { ...shared.nav, pricing: pricing.nav, private: "Navette privée", groups: "Navette de groupe", airport: "Navette aéroport" },
+  nav: { ...shared.nav, pricing: pricing.nav, wedding: occasions.wedding.nav, corporate: occasions.corporate.nav, private: "Navette privée", groups: "Navette de groupe", airport: "Navette aéroport" },
   hero: {
     badge: "Location de navette privée à Auckland",
     title1: "De votre porte à la ",
@@ -61,6 +62,8 @@ export default {
   },
   pages: {
     pricing: pricing.page,
+    wedding: occasions.wedding.page,
+    corporate: occasions.corporate.page,
     private: {
       eyebrow: "D'un point à un autre dans tout Auckland",
       title: "Location de",
@@ -177,6 +180,8 @@ export default {
   meta: {
     ...shared.meta,
     pricing: pricing.meta,
+    wedding: occasions.wedding.meta,
+    corporate: occasions.corporate.meta,
     siteTitle: "Shuttle Service — Navettes privées et de groupe à Auckland",
     home: { desc: "Shuttle Service propose la location de navettes privées et de groupe dans tout Auckland, y compris les transferts vers l'aéroport, les croisières et les événements. Prix fixes, 24h/24 et 7j/7. Réservez en ligne en 60 secondes." },
     private: { title: "Location de navette privée à Auckland — D'un point à un autre", desc: "Louez une navette privée avec chauffeur partout à Auckland : domaines viticoles, concerts, terminaux de croisière, excursions à Hobbiton et déplacements professionnels. Un véhicule, un prix fixe." },

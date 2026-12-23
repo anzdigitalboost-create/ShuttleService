@@ -13,7 +13,7 @@ const WHY_ICONS = [Users, CreditCard, Clock, Baby]
 // The hire section sits above the general reasons: this site is about hire
 // first, and the airport is one of three uses.
 const HIRE_ICONS = [Wine, Users, Bus]
-const HIRE_PATHS = ['/private-shuttle', '/group-shuttle']
+const HIRE_PATHS = ['/private-shuttle', '/group-shuttle', '/wedding-shuttle', '/corporate-shuttle']
 
 export default function Home() {
   const { t } = useTranslation()
@@ -93,7 +93,7 @@ export default function Home() {
           <SectionHeading eyebrow={t('home.hireEyebrow')} title={t('home.hireTitle')}>{t('home.hireText')}</SectionHeading>
           <FeatureGrid items={withIcons(t('home.hire'), HIRE_ICONS)} cols={3} />
           <p className="flex flex-wrap justify-center gap-x-8 gap-y-3 mt-10">
-            {t('home.hireLinks').map((label, i) => (
+            {[...t('home.hireLinks'), t('nav.wedding'), t('nav.corporate')].map((label, i) => (
               <Link key={HIRE_PATHS[i]} to={HIRE_PATHS[i]} className="inline-flex items-center gap-1.5 font-semibold text-brand hover:underline">
                 {label} <ArrowRight className="w-4 h-4" />
               </Link>

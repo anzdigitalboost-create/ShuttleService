@@ -1,10 +1,11 @@
 import pricing from './pricing/ja.js'
+import occasions from './occasions/ja.js'
 // 日本語 — must mirror en.js exactly (keys, list lengths, {{placeholders}}).
 import shared from './shared/ja.js'
 
 export default {
   ...shared,
-  nav: { ...shared.nav, pricing: pricing.nav, private: '貸切シャトル', groups: '団体シャトル', airport: '空港シャトル' },
+  nav: { ...shared.nav, pricing: pricing.nav, wedding: occasions.wedding.nav, corporate: occasions.corporate.nav, private: '貸切シャトル', groups: '団体シャトル', airport: '空港シャトル' },
   hero: {
     badge: 'オークランドの貸切シャトル',
     title1: "ご自宅の玄関から",
@@ -61,6 +62,8 @@ export default {
   },
   pages: {
     pricing: pricing.page,
+    wedding: occasions.wedding.page,
+    corporate: occasions.corporate.page,
     private: {
       eyebrow: 'オークランド内を目的地まで直行',
       title: '貸切シャトルの',
@@ -177,6 +180,8 @@ export default {
   meta: {
     ...shared.meta,
     pricing: pricing.meta,
+    wedding: occasions.wedding.meta,
+    corporate: occasions.corporate.meta,
     siteTitle: 'Shuttle Service — オークランドの貸切・団体シャトル',
     home: { desc: 'Shuttle Service は、空港、クルーズ、イベントへの送迎を含む貸切・団体シャトルをオークランド全域で提供しています。固定料金、24時間年中無休。60秒でオンライン予約。' },
     private: { title: 'オークランドの貸切シャトル — 目的地まで直行', desc: 'オークランドのどこへでも、ドライバー付きの貸切シャトルを。ワイナリー、コンサート、クルーズターミナル、Hobbiton 日帰り旅行、ビジネス利用に。車両1台、固定料金。' },
