@@ -1,10 +1,11 @@
 import pricing from './pricing/zh.js'
+import occasions from './occasions/zh.js'
 // 简体中文 — must mirror en.js exactly (keys, list lengths, {{placeholders}}).
 import shared from './shared/zh.js'
 
 export default {
   ...shared,
-  nav: { ...shared.nav, pricing: pricing.nav, private: '私人包车', groups: '团体包车', airport: '机场接送' },
+  nav: { ...shared.nav, pricing: pricing.nav, wedding: occasions.wedding.nav, corporate: occasions.corporate.nav, private: '私人包车', groups: '团体包车', airport: '机场接送' },
   hero: {
     badge: '奥克兰私人接驳车包车',
     title1: "从您家门口到",
@@ -61,6 +62,8 @@ export default {
   },
   pages: {
     pricing: pricing.page,
+    wedding: occasions.wedding.page,
+    corporate: occasions.corporate.page,
     private: {
       eyebrow: '奥克兰境内点到点',
       title: '私人接驳车',
@@ -177,6 +180,8 @@ export default {
   meta: {
     ...shared.meta,
     pricing: pricing.meta,
+    wedding: occasions.wedding.meta,
+    corporate: occasions.corporate.meta,
     siteTitle: 'Shuttle Service — 奥克兰私人及团体接驳车',
     home: { desc: 'Shuttle Service 在奥克兰提供私人及团体接驳车包车服务，包括机场、邮轮和活动接送。固定价格，全天候服务。60 秒在线预订。' },
     private: { title: '奥克兰私人接驳车包车 — 点到点', desc: '在奥克兰任何地方包一辆配司机的私人接驳车：酒庄、演唱会、邮轮码头、Hobbiton 一日游和商务出行。一辆车，一个固定价格。' },

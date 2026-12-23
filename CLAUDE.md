@@ -42,6 +42,11 @@ are this site's own.
   `NAV`, `AREAS`, `REDIRECTS`. Routes, the menu, the footer, the prerender
   snapshots and the sitemap all follow from this file.
   Pages here: `/private-shuttle`, `/group-shuttle`, `/airport-shuttle`, and `/pricing` (footer link only, `footer: true`; copy in `locales/pricing/<lang>.js`; states no fares; re-check the platform's `api/_lib/pricing.js` before changing it); no area pages (`AREAS = {}`).
+- Occasion pages `/wedding-shuttle` and `/corporate-shuttle` (2026-12-23; copy in
+  `locales/occasions/<lang>.js`, footer links plus the home hire section). They
+  describe guest and staff transport by van only. Do not promise things the
+  booking system cannot do: invoicing, hourly hire, a vehicle waiting all day,
+  multi-stop routes and several vans are all "call us".
 - Hire comes first on this site (Search Console, 2026-12-11: nearly all
   impressions were airport terms, which belong to the airport storefront). The
   home page has a hire section above "Why book with us"; the private and group
